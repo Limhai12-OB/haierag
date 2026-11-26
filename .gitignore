@@ -1,5 +1,3 @@
-.env
-.env.*
 !.env.example
 .DS_Store
 # python
@@ -18,7 +16,6 @@ frontend/out/
 *.log
 # IDE / OS
 .idea/
-.vscode/
 *.iml
 # tests / coverage
 coverage/
@@ -34,3 +31,4 @@ htmlcov/
 secrets/
 # model caches
 .cache/
+config.bat
